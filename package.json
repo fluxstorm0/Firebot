@@ -30,7 +30,7 @@
         "@types/uuid": "^10.0.0",
         "@typescript-eslint/eslint-plugin": "^5.62.0",
         "@typescript-eslint/parser": "^5.62.0",
-        "electron": "^31.4.0",
+        "electron": "^39.2.6",
         "eslint": "^8.56.0",
         "eslint-plugin-angular": "^4.0.1",
         "grunt": "^1.4.0",
