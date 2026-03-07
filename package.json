@@ -44,7 +44,7 @@
         "typescript": "^5.5.3"
     },
     "dependencies": {
-        "@aws-sdk/client-polly": "^3.26.0",
+        "@aws-sdk/client-polly": "^3.1004.0",
         "@crowbartools/firebot-custom-scripts-types": "^5.53.2-6",
         "@seald-io/nedb": "^4.0.4",
         "@twurple/api": "^7.1.0",
